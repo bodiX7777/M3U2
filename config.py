@@ -1,2 +1,2 @@
 DATABASE = "portfolio.db"
-token = "8504606864:AAE6jH3AYlunERQLN6jVXeQCOTmoRxk5O-8"
+token = ""
